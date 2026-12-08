@@ -2,5 +2,6 @@
 <%@taglib prefix="t" tagdir="/WEB-INF/tags" %>
 
 <t:pageTemplate pageTitle="About Parking Lot">
-    <h1>Welcome to the Parking Lot</h1>
+    <h1>About Parking Lot</h1>
+    <p>This application manages a parking lot with cars and their owners.</p>
 </t:pageTemplate>
