@@ -1,6 +1,7 @@
 package org.example.parkinglot.entities;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "cars")
@@ -11,8 +12,12 @@ public class Car {
     @Column(name = "id", nullable = false)
     private Long id;
 
+    @Size(min = 3, max = 100)
+    @Column(unique = true, nullable = false, length = 100)
     private String licensePlate;
 
+    @Size(min = 3, max = 100)
+    @Column(unique = true, nullable = false, length = 100)
     private String parkingSpot;
 
     @ManyToOne(optional = false)
